@@ -97,13 +97,24 @@ groups:
           - {label: Open the app, url: "https://01a155ac-51db-275e-103a-4c139985dd6d.share.connect.posit.cloud/"}
           - {label: Code on GitHub, url: "https://github.com/sawers-rellan-labs/MaizExpressN"}
 
+      - name: MaizExpressC
+        kind: Expression database
+        description: >-
+          Look up a maize gene and see how its expression responds to cold (chilling, freezing,
+          cold during germination, growth in a cool environment and recovery) across published
+          RNA-seq studies, study by study and pooled by tissue, temperature, time, growth system,
+          stage and genotype.
+        links:
+          - {label: Open the app, url: "https://01a1701f-0a1c-6672-b1c8-1bd80cc5548b.share.connect.posit.cloud/"}
+          - {label: Code on GitHub, url: "https://github.com/sawers-rellan-labs/MaizExpressC"}
+
       - name: "*Zea Lip*"
         kind: Lipid atlas
         description: >-
           Glycerolipid profiles across leaf development in B73, CML312 and Palomero Toluqueño,
           with web tools to browse and compare lipid levels across leaves and genotypes.
         links:
-          - {label: Browse the atlas, url: "https://rrellan.shinyapps.io/Zea-Lip/"}
+          - {label: Browse the atlas, url: "https://01a17585-b481-47eb-f1b5-a69f7da492d5.share.connect.posit.cloud/"}
           - {label: eFP browser, url: "https://bar.utoronto.ca/~dev/efp_maize_lipid/cgi-bin/efpWeb.cgi"}
           - {label: Preprint, url: "https://doi.org/10.64898/2026.05.07.723536"}
 
