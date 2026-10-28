@@ -32,6 +32,12 @@ cat("```{=html}\n",
 
 ### **2026**  
 
+**49** [Spatial cis-regulation decouples adaptation from immunity in maize](https://doi.org/10.1016/j.molp.2026.10.013). **COMMENTARY**  
+**Tao Zhong, Rubén Rellán-Álvarez**.
+
+**48** [WAK This Way: The Roles of Wall-Associated Kinases in Plant Disease Resistance](https://doi.org/10.1016/j.xplc.2026.102160).  
+**Tao Zhong**, Peter S. Ojiambo, **Rubén Rellán-Álvarez**, Peter Balint-Kurti.
+
 **47** [Two roads to a full ear: How maize domestication shaped form and function](https://doi.org/10.1111/jipb.70427). **COMMENTARY**  
 **Rubén Rellán-Álvarez**.
 
