@@ -116,7 +116,7 @@ groups:
         links:
           - {label: Browse the atlas, url: "https://01a17585-b481-47eb-f1b5-a69f7da492d5.share.connect.posit.cloud/"}
           - {label: eFP browser, url: "https://bar.utoronto.ca/~dev/efp_maize_lipid/cgi-bin/efpWeb.cgi"}
-          - {label: Preprint, url: "https://doi.org/10.64898/2026.05.07.723536"}
+          - {label: "Paper (The Plant Journal, 2026)", url: "https://doi.org/10.1111/tpj.71258"}
 
       - name: Sorghum Lipid Database (SoLD)
         kind: Database

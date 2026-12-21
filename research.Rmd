@@ -76,7 +76,7 @@ Plants remodel the glycerolipids in their membranes to cope with stress. In the 
 
 **Sorghum lipidomics.** We profiled the lipids of the 400-genotype Sorghum Association Panel under control conditions and under low phosphorus, low nitrogen and cold. We identified stress-responsive lipids, ran a genome-wide association study for each one, and are now validating candidate genes for tolerance to multiple stresses. You can explore the data in the [Sorghum Lipid Database (SoLD)](https://nirwan.shinyapps.io/SAP-Lipidomics-Database/).
 
-Read more: [*HPC1*](https://doi.org/10.1073/pnas.2100036119) (*PNAS*, 2022), [*Zea Lip*, an atlas of maize leaf glycerolipids](https://doi.org/10.64898/2026.05.07.723536) (preprint, 2026) and [SoLD](https://doi.org/10.64898/2026.06.05.727974) (preprint, 2026).
+Read more: [*HPC1*](https://doi.org/10.1073/pnas.2100036119) (*PNAS*, 2022), [*Zea Lip*, an atlas of maize leaf glycerolipids](https://doi.org/10.1111/tpj.71258) (*The Plant Journal*, 2026) and [SoLD](https://doi.org/10.64898/2026.06.05.727974) (preprint, 2026).
 
 ### Nitrogen and phosphorus efficiency {#nutrient-efficiency}
 
